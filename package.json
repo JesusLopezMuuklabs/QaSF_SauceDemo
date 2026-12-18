@@ -1,0 +1,20 @@
+{
+  "name": "qasf-saucedemo",
+  "version": "1.0.0",
+  "description": "E2E test suite for saucedemo.com using Playwright + TypeScript and the Page Object Model",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
